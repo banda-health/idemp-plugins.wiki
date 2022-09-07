@@ -1,16 +1,16 @@
 ## Install iDempiere
-BandaGo is built on top of [iDempiere](http://www.idempiere.org/) by developing plugins that provide specific functionality. In order to get BandaGo running you need to install iDempiere. Please follow the [iDempiere installation guide](http://wiki.idempiere.org/en/Install_Prerequisites) to set it up.
+BandaGo is built on top of [iDempiere](http://www.idempiere.org/) by developing plugins that provide specific functionality. In order to get BandaGo running you need to install iDempiere. Please follow these instructions:
+1. [Install prerequisites](http://wiki.idempiere.org/en/Install_Prerequisites)
+2. ​Install the iDempiere code from the [Banda Health iDempiere repository](https://github.com/banda-health/idempiere) using the `master` branch.
+3. [Set up Eclipse](https://wiki.idempiere.org/en/Setting_up_Eclipse)
+4. [Import your DB Seed](https://wiki.idempiere.org/en/Importing_DB_Seed_Manually)
+5. [Install iDempiere from Eclipse](https://wiki.idempiere.org/en/Configuring_iDempiere_within_Eclipse)
 
 After iDempiere has been installed successfully on your system, you can proceed to set up the BandaGo plugins.
 
 ### Notes about the iDempiere Installtion Guide/Troubleshooting
-1. ​Install the iDempiere code from the [Banda Health iDempiere repository](https://github.com/banda-health/idempiere) using the `master` branch.
-
-2. Go ahead and install the iDempiere seed database (we'll update it later).
-
-3. After you've completed the setup, if severla plugins are still showing with errors, you might need to right click on the plugin and go to Maven > Update Project... (this is needed because Eclipse doesn't autmoatically sync what it has in Maven with what's on the file system).
-
-4. Ensure you've installed iDempiere in a place where the absolute file system path doesn't have a space in the name.
+1. After you've completed the setup, if several plugins are still showing with errors, you might need to right click on the plugin and go to Maven > Update Project... (this is needed because Eclipse doesn't automatically sync what it has in Maven with what's on the file system).
+2. Ensure you've installed iDempiere in a place where the absolute file system path doesn't have a space in the name.
     1. BAD: `~/Banda Health/idempiere`
     2. GOOD: `~/Banda-Health/idempiere`
 
@@ -19,7 +19,6 @@ If you're running on Windows, reach out to Kevin on the run configuration you ne
 
 ## Apply DB Migrations
 1. Download our migrations from the [Banda Health migrations repository](https://github.com/banda-health/idemp-migration) and copy the folders into your `[IDEMPIERE_HOME]/migration` directory.
-
 2. Follow the [tutorial here](https://wiki.idempiere.org/en/Applying_additional_Migration_Scripts). If that doesn't work, proceed backwards in the tutorial steps until you can get things working and progress forward.
 
 ## Ensure Data Imports are available
