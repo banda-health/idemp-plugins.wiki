@@ -17,7 +17,7 @@ After iDempiere has been installed successfully on your system, you can proceed 
 If you're running on Windows, reach out to Kevin on the run configuration you need.
 
 ## Install the BandaGo plugins
-1. Download our current plugins from this repository.
+1. Download our current plugins from this repository and build them (see the [README.md](https://github.com/banda-health/idemp-plugins#readme)).
 
 2. Add your plugins to your iDempiere installation through Eclipse by following [this tutorial](https://wiki.idempiere.org/en/Developing_plug-ins_without_affecting_the_trunk).
 
