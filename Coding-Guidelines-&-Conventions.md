@@ -13,6 +13,11 @@
 			<td valign="top">Just don't do it.</td>
 			<td valign="top">Avoid practices that will cause code to break easier if dependencies change.</td>
 		</tr>
+		<tr>
+			<td valign="top">Variable/method naming</td>
+			<td valign="top">Do not use abbreviations, and be descriptive.</td>
+			<td valign="top">Write readable code.</td>
+		</tr>
 	</tbody>
 </table>
 
