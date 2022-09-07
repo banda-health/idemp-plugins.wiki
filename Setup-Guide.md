@@ -16,6 +16,14 @@ After iDempiere has been installed successfully on your system, you can proceed 
 #### Running on Windows
 If you're running on Windows, reach out to Kevin on the run configuration you need.
 
+## Apply DB Migrations
+1. Download our migrations from the [Banda Health migrations repository](https://github.com/banda-health/idemp-migration) and copy the folders into your `[IDEMPIERE_HOME]/migration` directory.
+
+2. Follow the [tutorial here](https://wiki.idempiere.org/en/Applying_additional_Migration_Scripts). If that doesn't work, proceed backwards in the tutorial steps until you can get things working and progress forward.
+
+## Ensure Data Imports are available
+1. ​From the downloaded code for the plugins, you'll notice a `data` directory. Copy this directory to your `[IDEMPIERE_HOME]` directory.
+
 ## Install the BandaGo plugins
 1. Download our current plugins from this repository and build them (see the [README.md](https://github.com/banda-health/idemp-plugins#readme)).
 
@@ -28,16 +36,8 @@ If you're running on Windows, reach out to Kevin on the run configuration you ne
 ![image](https://user-images.githubusercontent.com/1461567/188915178-7449b286-0e48-481d-9782-32cbcd94c9a8.png)
 5. Click "Apply" (but don't run yet).
 
-## Apply DB Migrations
-1. Download our migrations from the [Banda Health migrations repository](https://github.com/banda-health/idemp-migration) and copy the folders into your `[IDEMPIERE_HOME]/migration` directory.
-
-2. Follow the [tutorial here](https://wiki.idempiere.org/en/Applying_additional_Migration_Scripts). If that doesn't work, proceed backwards in the tutorial steps until you can get things working and progress forward.
-
 ## Install the BandaGo 2-packs
 The 2-packs are also found in the [Banda Health migrations repository](https://github.com/banda-health/idemp-migration). If you've copied them over as mentioned above in applying DB migrations, they'll automatically run a little while after you next start iDempiere.
-
-## Ensure Data Imports are available
-1. ​From the downloaded code for the plugins, you'll notice a `data` directory. Copy this directory to your `[IDEMPIERE_HOME]` directory.
 
 ## Creating a new Client
 1. Log in as `SuperUser` (password `System`) and select the "System" client.
