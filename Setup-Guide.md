@@ -1,8 +1,9 @@
+## Install iDempiere
 BandaGo is built on top of [iDempiere](http://www.idempiere.org/) by developing plugins that provide specific functionality. In order to get BandaGo running you need to install iDempiere. Please follow the [iDempiere installation guide](http://wiki.idempiere.org/en/Install_Prerequisites) to set it up.
 
 After iDempiere has been installed successfully on your system, you can proceed to set up the BandaGo plugins.
 
-#### Notes about the iDempiere Installtion Guide/Troubleshooting
+### Notes about the iDempiere Installtion Guide/Troubleshooting
 1. ​Install the iDempiere code from the [Banda Health iDempiere repository](https://github.com/banda-health/idempiere) using the `master` branch.
 
 2. Go ahead and install the iDempiere seed database (we'll update it later).
@@ -13,7 +14,7 @@ After iDempiere has been installed successfully on your system, you can proceed 
     1. BAD: `~/Banda Health/idempiere`
     2. GOOD: `~/Banda-Health/idempiere`
 
-#### Running on Windows
+### Running on Windows
 If you're running on Windows, reach out to Kevin on the run configuration you need.
 
 ## Apply DB Migrations
