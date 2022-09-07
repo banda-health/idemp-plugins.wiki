@@ -8,7 +8,7 @@ BandaGo is built on top of [iDempiere](http://www.idempiere.org/) by developing 
 
 After iDempiere has been installed successfully on your system, you can proceed to set up the BandaGo plugins.
 
-### Notes about the iDempiere Installtion Guide/Troubleshooting
+### Notes about the iDempiere Installation Guide/Troubleshooting
 1. After you've completed the setup, if several plugins are still showing with errors, you might need to right click on the plugin and go to Maven > Update Project... (this is needed because Eclipse doesn't automatically sync what it has in Maven with what's on the file system).
 2. Ensure you've installed iDempiere in a place where the absolute file system path doesn't have a space in the name.
     1. BAD: `~/Banda Health/idempiere`
