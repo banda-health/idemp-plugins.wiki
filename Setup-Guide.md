@@ -17,7 +17,9 @@ If you're running on Windows, reach out to Kevin on the run configuration you ne
 1. Download our current plugins from this repository.
 2. Add your plugins to your iDempiere installation through Eclipse by following [this tutorial](https://wiki.idempiere.org/en/Developing_plug-ins_without_affecting_the_trunk).
 3. Next, open your `server.product` run configuration in Eclipse, navigate to the "Plug-ins" tab and ensure you have the following things selected (not the start level and auto-start columns):
+![image](https://user-images.githubusercontent.com/1461567/188915105-68c5f403-7760-4944-81d5-3f3ba13da47b.png)
 ​​​​4. You'll also need to add Chuck's plugin:
+![image](https://user-images.githubusercontent.com/1461567/188915178-7449b286-0e48-481d-9782-32cbcd94c9a8.png)
 5. Click "Apply" (but don't run yet).
 
 ### Apply DB Migrations
@@ -33,5 +35,6 @@ The 2-packs are also found in the [Banda Health migrations repository](https://g
 ### Creating a new Client
 1. Log in as `SuperUser` (password `System`) and select the "System" client.
 2. In the search bar in the top left, search for the "Initial Banda Client Setup Process".
+![image](https://user-images.githubusercontent.com/1461567/188915238-536eeb94-3105-40e3-8782-7f9d03d5f6a4.png)
 3. Enter the client name "Banda Health" and hit "OK" at the bottom.
 4. Now you can log out and log back in to see your new client available. You can use this when using the new UI (React app).
