@@ -7,8 +7,8 @@ After iDempiere has been installed successfully on your system, you can proceed 
 2. Go ahead and install the iDempiere seed database (we'll update it later).
 3. After you've completed the setup, if severla plugins are still showing with errors, you might need to right click on the plugin and go to Maven > Update Project... (this is needed because Eclipse doesn't autmoatically sync what it has in Maven with what's on the file system).
 4. Ensure you've installed iDempiere in a place where the absolute file system path doesn't have a space in the name.
-  1. BAD: `~/Banda Health/idempiere`
-  2. GOOD: `~/Banda-Health/idempiere`
+    1. BAD: `~/Banda Health/idempiere`
+    2. GOOD: `~/Banda-Health/idempiere`
 
 #### Running on Windows
 If you're running on Windows, reach out to Kevin on the run configuration you need.
